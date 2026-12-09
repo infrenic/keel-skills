@@ -11,7 +11,7 @@ description: >-
 license: MIT
 metadata:
   author: Infrenic
-  version: "1.0.0"
+  version: "1.1.0"
   vertical: development
 ---
 
@@ -35,10 +35,20 @@ Turn a feature request into a reviewed, tested change that fits the existing cod
 4. Check git state: current branch, uncommitted changes, default branch. Never work directly on the default branch. Create a feature branch, or a git worktree when the user wants to keep working in the main checkout or run several features in parallel (in Claude Code, `claude -w <name>` starts a session in a new worktree; otherwise `git worktree add ../<repo>-<name> -b <branch>`). Copy needed untracked files such as `.env` into a new worktree only with the user's approval.
 5. Useful connectors, all optional: a git-hosting connector or CLI (GitHub `gh`, GitLab) for issues and pull requests; a docs connector (for example Context7) for current library APIs; a browser connector (Playwright MCP, Chrome DevTools MCP) for UI verification; an error-monitoring connector (for example Sentry) when fixing a reported bug.
 
+## When you cannot run code
+
+Sometimes there is no checkout or no shell: the user pasted files into a chat, or the session has no command tool. Do not stop at "I can't run this". Do the whole loop on paper and hand over a patch the user can apply and verify:
+
+1. Plan as usual: numbered acceptance criteria and a commands table copied from the pasted `package.json`, `Makefile` or equivalent (typecheck, lint, full tests, single test file, build). Do not invent commands that are not there.
+2. Name the branch and give the exact commands to create it (`git checkout -b <type>/<ticket>-<slug>` or a worktree), and the commit messages in the repo's convention, one per step.
+3. Write the tests in full, in the existing test file's style, one per acceptance criterion, and say for each how it should fail before the change ("fails: resolves instead of rejecting with 409").
+4. Write the implementation and any migration in full, with a rollback or backfill note for the migration.
+5. Hand over with a **Not run** block instead of the evidence block: every check listed as unverified, with the exact command for the user to run and the result to expect. Never write "done", "working" or "passing", and never show output you did not see.
+
 ## Workflow
 
 1. **Understand.** Restate the goal, the user-visible behaviour, and the acceptance criteria as a numbered list. Locate the code that will change: entry points, data models, similar existing features to copy patterns from. List unknowns and ask about any that change the design; make and state reasonable assumptions for the rest.
-2. **Plan.** Write a short plan using `references/plan-template.md`: approach, files to touch, data or API changes, migration and rollback, tests to write, and a sequence of small steps, each one independently committable and verifiable. Flag risky areas (auth, payments, migrations, public APIs, concurrency). For anything beyond a small change, show the plan and wait for approval before coding.
+2. **Plan.** Write a short plan using `references/plan-template.md`: approach, files to touch, data or API changes, migration and rollback, tests to write, and a sequence of small steps, each one independently committable and verifiable. Flag risky areas (auth, payments, migrations, public APIs, concurrency); every schema change gets a migration plan with a backfill for existing rows and a rollback. For anything beyond a small change, show the plan and wait for approval before coding.
 3. **Test first, per step.** For each step:
    1. Write or extend a test that expresses the next piece of behaviour. Follow existing test style, location and helpers.
    2. Run that single test and **confirm it fails for the expected reason** (not an import error or typo). Paste the failing line.
@@ -58,7 +68,9 @@ A hand-over summary in the conversation (and as the pull-request description if 
 
 - **What changed:** one paragraph, plus a list of commits
 - **Acceptance criteria:** each with met / not met and the evidence (test name, command output excerpt, screenshot)
-- **Evidence block:** the exact commands run and their final result lines, for example
+- **Plan:** numbered acceptance criteria and the table of the project's real commands (typecheck, lint, tests, single test, build) as discovered in step 3
+- **Branch and commits:** the branch or worktree used and each commit message
+- **Evidence block:** the exact commands run and their final result lines (or, if nothing could be run, a **Not run** block listing each command for the user to run), for example
   ```
   $ npm run typecheck   -> exit 0
   $ npm test            -> 214 passed, 0 failed

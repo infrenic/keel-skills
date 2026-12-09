@@ -10,7 +10,7 @@ description: >-
 license: MIT
 metadata:
   author: Infrenic
-  version: "1.0.0"
+  version: "1.1.0"
   vertical: sales
 ---
 
@@ -33,7 +33,7 @@ Give the seller a single page they can read in five minutes before a call that m
 
 ### 1. Account snapshot
 
-Five to seven bullets: what they do, size and stage, recent signals, how they found us or why we reached out, and anything already in the CRM. Every fact gets a source (URL, CRM record or email date).
+Five to seven bullets of one line each: what they do, size and stage, recent signals, how they found us or why we reached out, and anything already in the CRM. Every factual bullet ends with its source in brackets: a number pointing to the sources list (which gives the URL and date), or the record itself ("Owen's email reply", "HubSpot note, 3 Dec"). Put open gaps in a `[TODO: ...]` line after the bullets, not as a bullet.
 
 ### 2. Attendees
 
@@ -41,7 +41,13 @@ For each attendee: name, title, likely role in a buying decision (economic buyer
 
 ### 3. Hypotheses
 
-Write 2 to 4 hypotheses in the form: "We think <pain> because <evidence>; if true, <impact>. Test with question <n>." These are guesses to confirm or kill on the call, not facts to tell the buyer.
+Write 2 to 4 hypotheses, one sentence each, in exactly this form so they read as guesses and link to the questions:
+
+"We think <pain> because <evidence> [source]; if true, <impact>. Test with question <n>."
+
+Example: "We think approvals stall at the plants because the AP job ad says 'chase approvals across plants' [3]; if true, approvals are the biggest delay in the close. Test with question 3."
+
+Do not vary the wording ("Evidence:", "Q3"). These are guesses to confirm or kill on the call, not facts to tell the buyer, and the question numbers must match the numbered questions below.
 
 ### 4. Discovery questions
 
@@ -55,11 +61,11 @@ Pick 8 to 12 questions from the bank in [references/discovery-question-bank.md](
 6. **Timeline**: why now, and what happens if nothing changes. Any event that sets a date.
 7. **Budget**: whether money is set aside, who controls it, how spend like this is usually justified.
 
-Mark the 3 questions that matter most with a star, so the seller knows what to protect if time runs short.
+Number the questions and keep each under about 20 words. Mark exactly 3 with a star (★), so the seller knows what to protect if time runs short; one of them must address the thing the user most wants to learn. Ask about pain before budget.
 
 ### 5. Likely objections
 
-List the 3 to 5 most likely objections for this account and persona. For each: the objection, why they might raise it, an honest response in one or two sentences, and a question to understand it better. Draw responses from `company-context.md`. If there is no supported answer (for example, a missing feature), say so plainly and write how to handle it truthfully; never suggest promising something that does not exist.
+List the 3 or 4 most likely objections for this account and persona. For each: the objection, an honest response in one or two sentences, and a question to understand it better. Never state a price, a discount or a roadmap date in a response; if pricing is not public, the response says how pricing is scoped. Draw responses from `company-context.md`. If there is no supported answer (for example, a missing feature), say so plainly and write how to handle it truthfully; never suggest promising something that does not exist.
 
 ### 6. Desired next step
 
@@ -72,7 +78,11 @@ Add the disqualifiers: answers that would mean this is not a fit now (for exampl
 
 ### 7. Agenda to propose at the start
 
-Three lines the seller can say in the first minute: purpose, proposed flow, and a check that the time still works. Example shape: "I'd like to understand <area>, share briefly how we've helped similar teams if relevant, and agree whether a next step makes sense. Does that work, and is there anything you want to make sure we cover?"
+Three short numbered lines the seller can say in the first minute:
+
+1. Purpose: "I'd like to understand <area>."
+2. Flow: "Then, if it's relevant, I'll share briefly how we've helped similar teams, and we'll decide together whether a next step makes sense."
+3. Check: "Does that still work for <length>, and is there anything you want to make sure we cover?"
 
 ## Output
 
@@ -90,6 +100,10 @@ Goal for this call: <one line>
 ## Opening agenda         (3 lines)
 Sources: numbered list
 ```
+
+Word budget (the brief must fit one printed page, so cut rather than overflow): snapshot about 90 words, hypotheses about 90, questions about 200, objections table 4 rows maximum, next step 3 lines, agenda 3 lines. Leave out commentary before or after the brief, apart from a list of up to 3 `[TODO]`s the seller should fill before the call.
+
+Before handing over, check: header has company, date, time with time zone and length; 5 to 7 sourced snapshot bullets; every hypothesis uses the exact form and points to a real question number; 8 to 12 questions with exactly 3 stars; primary and fallback next steps with dates; disqualifiers; 3-line agenda; numbered sources with URL and date. Fix anything missing.
 
 Offer to save the brief as a file or attach it to the CRM deal or calendar event; **do that only after the user approves**.
 

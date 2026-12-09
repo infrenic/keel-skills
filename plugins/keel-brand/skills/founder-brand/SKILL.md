@@ -11,7 +11,7 @@ description: >-
 license: MIT
 metadata:
   author: Infrenic
-  version: "1.0.0"
+  version: "1.1.0"
   vertical: brand
 ---
 
@@ -43,13 +43,16 @@ Help a founder become the person their buyers think of for one specific problem,
 
 ### 1. Positioning statement
 
-Write one sentence and test it with the founder:
+Write one sentence and test it with the founder. Keep all three parts, including the word "by":
 "I help <specific audience> <achieve or avoid something> by <the founder's distinct approach or experience>."
+- Good: "I help controllers at 50 to 500 person companies stop losing days to invoice approvals by sharing what 8 years running AP taught me."
+- Not this: "I help finance teams with AP, as a former controller." (vague audience, no outcome, no "by" clause)
+
 Plus: a 2-line bio version, the topic they want to be known for in 3 words, and 3 things they will not post about. If the founder cannot agree on one audience, pick the buyer of the company's product.
 
 ### 2. Content pillars (3 to 4)
 
-Each pillar is a recurring theme where the founder has earned authority. For each, write: name, why this founder can speak on it, the reader's question it answers, 5 post ideas drawn from the founder's own stories and data. A typical spread:
+Pick exactly 3 or 4 pillars. Each is a recurring theme where the founder has earned authority. For each, write: name, why this founder can speak on it, the reader's question it answers, and 5 post ideas. Every story the founder gave you should appear as a post idea under some pillar, named so the founder recognises it (for example "the $48,000 duplicate payment"); fill the rest from their samples and data, not from generic topics. A typical spread:
 - **Expertise**: how the problem actually gets solved; frameworks, teardown, mistakes.
 - **Building in public**: decisions, numbers the founder is comfortable sharing, lessons.
 - **Customer and market**: patterns seen across customers (anonymised unless permitted), industry shifts.
@@ -74,7 +77,10 @@ Use [references/formats-and-hooks.md](references/formats-and-hooks.md). For each
 - body in short paragraphs, under 250 words unless it is a deliberate long-form story,
 - end with a question or a clear takeaway, not "Agree?",
 - keep the founder's phrasing from their memo or samples. If a line sounds like a generic LinkedIn post, rewrite it.
-Run every draft through the `brand-voice-check` skill if available.
+
+**Use only what the founder told you.** A draft may contain only facts, numbers, events and quotes the founder gave you. Do not fill gaps in a story with plausible scenes, dialogue, reactions or outcomes ("they loved the demo", "nobody was careless", "we won the next three deals"): put a `[TODO: what happened next?]` where the story needs a detail you do not have. Leave unpermitted names out entirely; do not hint at them ("a logistics customer").
+
+Under each draft, add a one-line fact check that lists the facts used and where each came from (for example: "$48,000, 2021, five months: your story 1"). If a fact has no source, remove it before showing the draft. Run every draft through the `brand-voice-check` skill if available.
 
 ### 5. Comment strategy
 

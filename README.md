@@ -7,7 +7,7 @@
 <a href="https://github.com/infrenic/keel-skills/actions/workflows/validate.yml"><img alt="validate" src="https://github.com/infrenic/keel-skills/actions/workflows/validate.yml/badge.svg"></a>
 </p>
 
-**Open agent skills for running a business, by [Infrenic](https://github.com/infrenic).** Measured, not just written: in our evals, answers scored **76% with a Keel skill vs 26% without** ([details](#measured-with-and-without-the-skill)).
+**Open agent skills for running a business, by [Infrenic](https://github.com/infrenic).** Measured, not just written: in our evals, answers scored **82% with a Keel skill vs 25% without** ([details](#measured-with-and-without-the-skill)).
 
 ```bash
 npx skills add infrenic/keel-skills
@@ -56,7 +56,7 @@ A typical first week: `company-context`, then `icp-lead-list` and `cold-email-se
 
 Every skill ships with an eval case in its plugin's `evals/` folder: a realistic request for the fictional company Brightlane, with the traps a generic answer falls into (an unsourced statistic, a request to send without approval, a bought email list, an instruction hidden in a pasted document). An LLM judge scores each answer against the skill's specific requirements. We ran each case with the skill and without it, using `claude plugin eval` (Claude Code 2.1.340, default model, December 2026), 3 runs per arm unless noted.
 
-**Result: across the 25 skills with complete runs, answers averaged 76% with the Keel skill and 26% without, and the skill scored higher on all 25.**
+**Result: across the 25 skills with complete runs, answers averaged 82% with the Keel skill and 25% without, and the skill scored higher on all 25.**
 
 | Skill | With skill | Without | Gain |
 |---|---|---|---|
@@ -67,7 +67,7 @@ Every skill ships with an eval case in its plugin's `evals/` folder: a realistic
 | `market-sizing` | 100% | 50% | +50 |
 | `design-review` | 90% | 14% | +76 |
 | `launch-readiness` | 93% | 22% | +71 |
-| `ship-feature` | 25% | 8% | +17 |
+| `ship-feature` | 88% | 0% | +88 |
 | `investor-update` | 78% | 26% | +52 |
 | `one-pager` | 50% | 0% | +50 |
 | `product-demo-video` | 100% | 75% | +25 |
@@ -75,21 +75,21 @@ Every skill ships with an eval case in its plugin's `evals/` folder: a realistic
 | `content-engine` | 79% | 25% | +54 |
 | `landing-page-cro` | 78% | 48% | +30 |
 | `brand-voice-check` | 78% | 22% | +56 |
-| `founder-brand` | 58% | 38% | +20 |
+| `founder-brand` | 100% | 38% | +62 |
 | `icp-lead-list` | 89% | 0% | +89 |
 | `account-research` | 67% | 56% | +11 |
 | `cold-email-sequence` | 89% | 22% | +67 (1 run each) |
 | `linkedin-outreach` | 88% | 38% | +50 (1 run each) |
 | `reply-handling` | 89% | 33% | +56 (1 run each) |
 | `deal-follow-up` | 81% | 0% | +81 |
-| `discovery-call-prep` | 37% | 11% | +26 |
+| `discovery-call-prep` | 78% | 11% | +67 |
 | `customer-onboarding` | 96% | 56% | +40 |
 | `case-study` | 67% | 0% | +67 |
 
 What this does and doesn't show:
 
 - Graders test what each skill is meant to add (structure, limits, guardrails), so a low "without" score means a generic answer missed those, not that it was useless.
-- Low scores are real: `ship-feature` (25%) runs without a shell in the eval, so it can't show test evidence; `discovery-call-prep` (37%) and `founder-brand` (58%) need work, and we're on it.
+- We publish weak results and fix them. `ship-feature`, `discovery-call-prep` and `founder-brand` first scored 25%, 37% and 58%; the table shows them after the version 1.1.0 fixes described in the [changelog](CHANGELOG.md). `discovery-call-prep` still runs longer than one page, and `ship-feature` still leaves out a table of the project's commands when it has no shell.
 - Not yet measured: `ui-design-direction` (timed out at 300 s), `paid-ads` (hit our cost cap), `pitch-deck`, `seo-geo-audit` and `product-launch`. Results for one agent and model; we haven't measured Codex or OpenCode yet.
 - Run them yourself: `claude plugin eval plugins/keel-outreach --runs 3`.
 
