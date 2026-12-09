@@ -15,5 +15,8 @@
     "launch-checklist"
   ],
   "homepage": "https://github.com/infrenic/keel-skills",
-  "repository": "https://github.com/infrenic/keel-skills"
+  "repository": "https://github.com/infrenic/keel-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-development",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
 }

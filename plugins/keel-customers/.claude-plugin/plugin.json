@@ -1,0 +1,22 @@
+{
+  "name": "keel-customers",
+  "version": "1.0.0",
+  "description": "B2B customer onboarding plans and approved, evidence-based case studies.",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "customer-success",
+    "onboarding",
+    "case-study",
+    "business"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-customers",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
+}

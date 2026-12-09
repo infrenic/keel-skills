@@ -1,0 +1,30 @@
+name: Skill feedback or bug
+description: A skill gave a wrong, weak or unsafe result
+labels: ["skill feedback"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: "e.g. cold-email-sequence"
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent
+      options: [Claude Code, claude.ai or Claude desktop, OpenAI Codex, OpenCode, Cursor, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: What you asked
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true

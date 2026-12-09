@@ -1,7 +1,7 @@
 {
   "name": "keel-marketing",
-  "version": "1.0.0",
-  "description": "Content engine, SEO plus AI-search (GEO) audit, and product launch planning.",
+  "version": "1.1.0",
+  "description": "Content engine, SEO plus AI-search (GEO) audit, product launches, landing-page conversion and paid ads.",
   "author": {
     "name": "Infrenic",
     "url": "https://github.com/infrenic"
@@ -13,5 +13,8 @@
     "agent-skills",
     "marketing",
     "business"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-marketing",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
 }

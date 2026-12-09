@@ -6,15 +6,22 @@
   },
   "metadata": {
     "description": "Keel Skills by Infrenic: open Agent Skills for running a business, for Claude, Codex, OpenCode and any agent that reads SKILL.md: one plugin per vertical, from UI/UX and development to marketing, leads, outreach and sales.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "keel-foundation",
       "source": "./plugins/keel-foundation",
-      "description": "Company context every other Keel skill reads (ICP, offer, positioning, voice), plus a security review for third-party skills, plugins and MCP servers.",
+      "description": "Company context every other Infrenic skill reads (ICP, offer, positioning, voice), plus a security review for third-party skills, plugins and MCP servers.",
       "version": "1.0.0",
       "category": "foundation"
+    },
+    {
+      "name": "keel-strategy",
+      "source": "./plugins/keel-strategy",
+      "description": "Competitor teardowns, pricing and packaging, and market sizing built on cited sources and explicit assumptions.",
+      "version": "1.0.0",
+      "category": "strategy"
     },
     {
       "name": "keel-design",
@@ -33,8 +40,8 @@
     {
       "name": "keel-presentations",
       "source": "./plugins/keel-presentations",
-      "description": "Pitch decks and one-pagers with a clear narrative, tight slides and clean exports.",
-      "version": "1.0.0",
+      "description": "Pitch decks, one-pagers and investor updates with a clear narrative, tight slides and clean exports.",
+      "version": "1.1.0",
       "category": "presentations"
     },
     {
@@ -47,8 +54,8 @@
     {
       "name": "keel-marketing",
       "source": "./plugins/keel-marketing",
-      "description": "Content engine, SEO plus AI-search (GEO) audit, and product launch planning.",
-      "version": "1.0.0",
+      "description": "Content engine, SEO plus AI-search (GEO) audit, product launches, landing-page conversion and paid ads.",
+      "version": "1.1.0",
       "category": "marketing"
     },
     {
@@ -78,6 +85,13 @@
       "description": "Discovery-call prep and post-call follow-up that moves deals to close.",
       "version": "1.0.0",
       "category": "sales"
+    },
+    {
+      "name": "keel-customers",
+      "source": "./plugins/keel-customers",
+      "description": "B2B customer onboarding plans and approved, evidence-based case studies.",
+      "version": "1.0.0",
+      "category": "customers"
     }
   ]
 }

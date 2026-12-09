@@ -13,5 +13,8 @@
     "agent-skills",
     "video",
     "business"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-video",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
 }

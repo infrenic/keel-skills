@@ -58,7 +58,7 @@ Prices above come from third-party comparisons collected in December 2026 unless
 ## Further reading
 
 - Anthropic `sales` plugin (knowledge-work-plugins): <https://github.com/anthropics/knowledge-work-plugins/tree/main/sales>
-- Apollo MCP server docs: <https://docs.apollo.io/docs/apollo-mcp-server-documentation>
+- Apollo MCP server docs: <https://docs.apollo.io/docs/apollo-mcp>
 - Hunter MCP server: <https://hunter.io/blog/hunter-mcp-server-bringing-ai-and-b2b-data-together>
 - Exa MCP server: <https://github.com/exa-labs/exa-mcp-server>
 - Clay MCP guide: <https://www.clay.com/guides/clay-mcp>

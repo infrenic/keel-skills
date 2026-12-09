@@ -13,5 +13,8 @@
     "agent-skills",
     "outreach",
     "business"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-outreach",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
 }

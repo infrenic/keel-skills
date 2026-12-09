@@ -13,5 +13,8 @@
     "agent-skills",
     "brand",
     "business"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-brand",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
 }

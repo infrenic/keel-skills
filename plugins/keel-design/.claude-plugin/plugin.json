@@ -16,5 +16,8 @@
     "design-review"
   ],
   "homepage": "https://github.com/infrenic/keel-skills",
-  "repository": "https://github.com/infrenic/keel-skills"
+  "repository": "https://github.com/infrenic/keel-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-design",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
 }

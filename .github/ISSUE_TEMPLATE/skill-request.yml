@@ -1,0 +1,24 @@
+name: Skill request
+description: Suggest a new skill or a new business area
+labels: ["skill request"]
+body:
+  - type: input
+    id: job
+    attributes:
+      label: What job should the skill do?
+      placeholder: "e.g. Write a weekly investor update from my metrics"
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do this today, and what goes wrong?
+  - type: textarea
+    id: prompts
+    attributes:
+      label: What would you say to your agent to start it?
+      placeholder: '"draft this month''s investor update"'
+  - type: input
+    id: tools
+    attributes:
+      label: Tools or connectors involved (optional)

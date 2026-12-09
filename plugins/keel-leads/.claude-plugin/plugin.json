@@ -13,5 +13,8 @@
     "agent-skills",
     "leads",
     "business"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-leads",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
 }

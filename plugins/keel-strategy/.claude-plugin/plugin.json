@@ -1,0 +1,23 @@
+{
+  "name": "keel-strategy",
+  "version": "1.0.0",
+  "description": "Competitor teardowns, pricing and packaging, and market sizing built on cited sources and explicit assumptions.",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "strategy",
+    "competitive-analysis",
+    "pricing",
+    "market-sizing",
+    "business"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-strategy",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
+}

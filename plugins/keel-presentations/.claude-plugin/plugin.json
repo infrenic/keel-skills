@@ -1,7 +1,7 @@
 {
   "name": "keel-presentations",
-  "version": "1.0.0",
-  "description": "Pitch decks and one-pagers with a clear narrative, tight slides and clean exports.",
+  "version": "1.1.0",
+  "description": "Pitch decks, one-pagers and investor updates with a clear narrative, tight slides and clean exports.",
   "author": {
     "name": "Infrenic",
     "url": "https://github.com/infrenic"
@@ -13,5 +13,8 @@
     "agent-skills",
     "presentations",
     "business"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/infrenic/keel-skills/tree/main/plugins/keel-presentations",
+  "supportUrl": "https://github.com/infrenic/keel-skills/issues"
 }
