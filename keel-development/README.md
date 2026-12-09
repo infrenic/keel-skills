@@ -6,7 +6,7 @@ Neither skill claims something works without command output or screenshots from 
 
 ## Install
 
-Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
+Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
 
 In Claude Code:
 

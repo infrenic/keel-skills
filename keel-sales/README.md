@@ -8,14 +8,14 @@ Pairs with `keel-leads` (account briefs feed call prep) and `keel-outreach` (int
 
 ## Install
 
-Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
+Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
 
 ```bash
 claude plugin marketplace add infrenic/keel-skills
 claude plugin install keel-sales@keel-skills
 ```
 
-Inside Claude Code, run the same commands with a leading slash (`/plugin marketplace add ...`). On claude.ai, zip a skill folder (for example `plugins/keel-sales/skills/discovery-call-prep`) and upload it under **Customize → Skills**.
+Inside Claude Code, run the same commands with a leading slash (`/plugin marketplace add ...`). On claude.ai, zip a skill folder (for example `keel-sales/skills/discovery-call-prep`) and upload it under **Customize → Skills**.
 
 ## Skills
 

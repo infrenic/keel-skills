@@ -16,18 +16,18 @@ Every skill is original Infrenic work, MIT-licensed, and Markdown only: no scrip
 
 | Vertical | Plugin | Skills |
 |---|---|---|
-| Foundation | [`keel-foundation`](plugins/keel-foundation) | `company-context`, `skill-security-review` |
-| UI/UX design | [`keel-design`](plugins/keel-design) | `ui-design-direction`, `design-review` |
-| Development | [`keel-development`](plugins/keel-development) | `ship-feature`, `launch-readiness` |
-| Presentations | [`keel-presentations`](plugins/keel-presentations) | `pitch-deck`, `one-pager` |
-| Video | [`keel-video`](plugins/keel-video) | `product-demo-video`, `video-script` |
-| Marketing | [`keel-marketing`](plugins/keel-marketing) | `content-engine`, `seo-geo-audit`, `product-launch` |
-| Brand presence | [`keel-brand`](plugins/keel-brand) | `founder-brand`, `brand-voice-check` |
-| Leads | [`keel-leads`](plugins/keel-leads) | `icp-lead-list`, `account-research` |
-| Outreach | [`keel-outreach`](plugins/keel-outreach) | `cold-email-sequence`, `linkedin-outreach`, `reply-handling` |
-| Sales | [`keel-sales`](plugins/keel-sales) | `discovery-call-prep`, `deal-follow-up` |
+| Foundation | [`keel-foundation`](keel-foundation) | `company-context`, `skill-security-review` |
+| UI/UX design | [`keel-design`](keel-design) | `ui-design-direction`, `design-review` |
+| Development | [`keel-development`](keel-development) | `ship-feature`, `launch-readiness` |
+| Presentations | [`keel-presentations`](keel-presentations) | `pitch-deck`, `one-pager` |
+| Video | [`keel-video`](keel-video) | `product-demo-video`, `video-script` |
+| Marketing | [`keel-marketing`](keel-marketing) | `content-engine`, `seo-geo-audit`, `product-launch` |
+| Brand presence | [`keel-brand`](keel-brand) | `founder-brand`, `brand-voice-check` |
+| Leads | [`keel-leads`](keel-leads) | `icp-lead-list`, `account-research` |
+| Outreach | [`keel-outreach`](keel-outreach) | `cold-email-sequence`, `linkedin-outreach`, `reply-handling` |
+| Sales | [`keel-sales`](keel-sales) | `discovery-call-prep`, `deal-follow-up` |
 
-Each skill lives at `plugins/<plugin>/skills/<skill>/`. Each plugin README has example prompts, recommended connectors and further reading.
+Each skill lives at `<plugin>/skills/<skill>/`. Each plugin README has example prompts, recommended connectors and further reading.
 
 ## Install for any agent
 
@@ -57,13 +57,13 @@ git clone https://github.com/infrenic/keel-skills.git
 For example, to give every skill to Codex for your user:
 
 ```bash
-mkdir -p ~/.codex/skills && cp -R keel-skills/plugins/*/skills/* ~/.codex/skills/
+mkdir -p ~/.codex/skills && cp -R keel-skills/keel-*/skills/* ~/.codex/skills/
 ```
 
 Or only the marketing skills, for one project, in OpenCode or any agent that reads `.agents/skills`:
 
 ```bash
-mkdir -p .agents/skills && cp -R keel-skills/plugins/keel-marketing/skills/* .agents/skills/
+mkdir -p .agents/skills && cp -R keel-skills/keel-marketing/skills/* .agents/skills/
 ```
 
 Restart the agent if it doesn't pick up new skills. Folder conventions change between versions, so check your agent's skills docs if one isn't found.
@@ -78,7 +78,7 @@ Restart the agent if it doesn't pick up new skills. Folder conventions change be
 
 ### Claude apps (claude.ai, desktop)
 
-Zip a skill folder (for example `plugins/keel-marketing/skills/content-engine`) and upload it under **Customize > Skills**. Team and Enterprise owners can provision skills for the whole organisation.
+Zip a skill folder (for example `keel-marketing/skills/content-engine`) and upload it under **Customize > Skills**. Team and Enterprise owners can provision skills for the whole organisation.
 
 ## How these skills behave
 

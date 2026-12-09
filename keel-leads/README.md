@@ -8,14 +8,14 @@ Works best after you run `company-context` from `keel-foundation`, so both skill
 
 ## Install
 
-Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
+Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
 
 ```bash
 claude plugin marketplace add infrenic/keel-skills
 claude plugin install keel-leads@keel-skills
 ```
 
-Inside Claude Code, run the same commands with a leading slash (`/plugin marketplace add ...`). On claude.ai, zip a skill folder (for example `plugins/keel-leads/skills/icp-lead-list`) and upload it under **Customize → Skills**.
+Inside Claude Code, run the same commands with a leading slash (`/plugin marketplace add ...`). On claude.ai, zip a skill folder (for example `keel-leads/skills/icp-lead-list`) and upload it under **Customize → Skills**.
 
 ## Skills
 

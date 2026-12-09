@@ -19,14 +19,14 @@ present, so ICP, positioning and voice do not need to be re-entered.
 
 ## Install
 
-Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
+Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
 
 ```bash
 claude plugin marketplace add infrenic/keel-skills
 claude plugin install keel-presentations@keel-skills
 ```
 
-On claude.ai, zip a skill folder (for example `plugins/keel-presentations/skills/pitch-deck`) and upload it under
+On claude.ai, zip a skill folder (for example `keel-presentations/skills/pitch-deck`) and upload it under
 **Customize → Skills**.
 
 ## Recommended connectors and tools
