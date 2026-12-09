@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Keel Skills: open agent skills for running a business" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Infrenic Keel Skills: open agent skills for running a business" width="100%"></p>
 
 <p align="center">
 <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-0F766E"></a>
@@ -7,13 +7,15 @@
 <a href="https://github.com/infrenic/keel-skills/actions/workflows/validate.yml"><img alt="validate" src="https://github.com/infrenic/keel-skills/actions/workflows/validate.yml/badge.svg"></a>
 </p>
 
-**Open agent skills for running a business, by [Infrenic](https://github.com/infrenic).** Measured, not just written: in our evals, answers scored **82% with a Keel skill vs 25% without** ([details](#measured-with-and-without-the-skill)).
+# Infrenic Keel Skills
+
+**Open agent skills for running a business, by [Infrenic](https://github.com/infrenic).** Website: [infrenic.github.io/keel-skills](https://infrenic.github.io/keel-skills/), with a page for every skill. Measured, not just written: in our evals, answers scored **82% with a Keel skill vs 25% without** ([details](#measured-with-and-without-the-skill)).
 
 ```bash
 npx skills add infrenic/keel-skills
 ```
 
-Keel Skills is a set of 30 skills that teach an AI agent how to do the work of a small company well: design and build the product, make decks and demo videos, market it, build a brand, find leads, reach out, close customers, and onboard them. They are grouped into 12 plugins, one per area of the business.
+Infrenic Keel Skills is a set of 30 skills that teach an AI agent how to do the work of a small company well: design and build the product, make decks and demo videos, market it, build a brand, find leads, reach out, close customers, and onboard them. They are grouped into 12 plugins, one per area of the business.
 
 Each skill is a plain [Agent Skill](https://agentskills.io): a folder containing a `SKILL.md` file of instructions, plus optional templates and checklists. Any agent that reads `SKILL.md` can use them, including **Claude** (Claude Code, claude.ai, the desktop app, Cowork), **OpenAI Codex**, **OpenCode**, **Cursor** and **Gemini CLI**.
 
@@ -248,6 +250,7 @@ keel-skills/
 ├── LICENSE                       # MIT
 ├── examples/                     # real outputs for a fictional company
 ├── skills.sh.json                # groups the skills on skills.sh
+├── scripts/build_site.py         # builds the website from every SKILL.md
 ├── .claude-plugin/
 │   └── marketplace.json          # Claude Code marketplace listing all 12 plugins
 └── plugins/
