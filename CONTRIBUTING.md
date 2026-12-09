@@ -5,7 +5,7 @@ Every skill in this repo is original Infrenic work. Do not copy text, structure 
 ## Layout
 
 ```
-keel-<vertical>/
+plugins/keel-<vertical>/
   .claude-plugin/plugin.json
   README.md                     # what the plugin does, skills table, recommended connectors, further reading
   skills/<skill-name>/

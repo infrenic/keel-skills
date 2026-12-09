@@ -11,70 +11,70 @@
   "plugins": [
     {
       "name": "keel-foundation",
-      "source": "./keel-foundation",
+      "source": "./plugins/keel-foundation",
       "description": "Company context every other Keel skill reads (ICP, offer, positioning, voice), plus a security review for third-party skills, plugins and MCP servers.",
       "version": "1.0.0",
       "category": "foundation"
     },
     {
       "name": "keel-design",
-      "source": "./keel-design",
+      "source": "./plugins/keel-design",
       "description": "Distinctive, on-brand UI/UX: design direction and tokens from real constraints, and design review of built UI against screenshots.",
       "version": "1.0.0",
       "category": "design"
     },
     {
       "name": "keel-development",
-      "source": "./keel-development",
+      "source": "./plugins/keel-development",
       "description": "Ship features safely: plan, test-first build, verify with evidence and review, plus a pre-release go/no-go readiness check.",
       "version": "1.0.0",
       "category": "development"
     },
     {
       "name": "keel-presentations",
-      "source": "./keel-presentations",
+      "source": "./plugins/keel-presentations",
       "description": "Pitch decks and one-pagers with a clear narrative, tight slides and clean exports.",
       "version": "1.0.0",
       "category": "presentations"
     },
     {
       "name": "keel-video",
-      "source": "./keel-video",
+      "source": "./plugins/keel-video",
       "description": "Product demo and explainer videos: script, record a real click-path, voiceover, captions and render.",
       "version": "1.0.0",
       "category": "video"
     },
     {
       "name": "keel-marketing",
-      "source": "./keel-marketing",
+      "source": "./plugins/keel-marketing",
       "description": "Content engine, SEO plus AI-search (GEO) audit, and product launch planning.",
       "version": "1.0.0",
       "category": "marketing"
     },
     {
       "name": "keel-brand",
-      "source": "./keel-brand",
+      "source": "./plugins/keel-brand",
       "description": "Founder-led brand presence on LinkedIn and elsewhere, and brand-voice checks before anything ships.",
       "version": "1.0.0",
       "category": "brand"
     },
     {
       "name": "keel-leads",
-      "source": "./keel-leads",
+      "source": "./plugins/keel-leads",
       "description": "Turn an ICP into a scored, enriched lead list, and research target accounts.",
       "version": "1.0.0",
       "category": "leads"
     },
     {
       "name": "keel-outreach",
-      "source": "./keel-outreach",
+      "source": "./plugins/keel-outreach",
       "description": "Compliant, personalised cold email sequences and LinkedIn message drafts, with deliverability guardrails.",
       "version": "1.0.0",
       "category": "outreach"
     },
     {
       "name": "keel-sales",
-      "source": "./keel-sales",
+      "source": "./plugins/keel-sales",
       "description": "Discovery-call prep and post-call follow-up that moves deals to close.",
       "version": "1.0.0",
       "category": "sales"

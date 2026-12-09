@@ -1,10 +1,10 @@
 # keel-brand
 
-Brand skills for founder-led companies: build the founder's presence on LinkedIn (then X and YouTube), and check every draft against the company's voice and claims before it ships. Both skills read your `company-context.md` (from `keel-foundation`) for audience, positioning, proof and voice. Claude drafts and reviews; people post.
+Brand skills for founder-led companies: build the founder's presence on LinkedIn (then X and YouTube), and check every draft against the company's voice and claims before it ships. Both skills read your `company-context.md` (from `keel-foundation`) for audience, positioning, proof and voice. The agent drafts and reviews; people post.
 
 ## Install
 
-Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
+Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
 
 In Claude Code:
 

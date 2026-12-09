@@ -8,14 +8,14 @@ Pairs with `keel-leads` (lead lists and account briefs feed the personalisation)
 
 ## Install
 
-Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
+Works with Claude, Codex, OpenCode, Cursor and any agent that reads `SKILL.md`: see [Install for any agent](../../README.md#install-for-any-agent). Claude Code users can also install it as a plugin:
 
 ```bash
 claude plugin marketplace add infrenic/keel-skills
 claude plugin install keel-outreach@keel-skills
 ```
 
-Inside Claude Code, run the same commands with a leading slash (`/plugin marketplace add ...`). On claude.ai, zip a skill folder (for example `keel-outreach/skills/cold-email-sequence`) and upload it under **Customize → Skills**.
+Inside Claude Code, run the same commands with a leading slash (`/plugin marketplace add ...`). On claude.ai, zip a skill folder (for example `plugins/keel-outreach/skills/cold-email-sequence`) and upload it under **Customize → Skills**.
 
 ## Skills
 
