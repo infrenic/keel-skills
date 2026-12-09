@@ -1,0 +1,20 @@
+{
+  "name": "keel-design",
+  "description": "Distinctive, on-brand UI/UX: design direction and tokens from real constraints, and design review of built UI against screenshots.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "ux",
+    "design-system",
+    "design-tokens",
+    "accessibility",
+    "design-review"
+  ],
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "keel-leads",
+  "version": "1.0.0",
+  "description": "Turn an ICP into a scored, enriched lead list, and research target accounts.",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "leads",
+    "business"
+  ]
+}

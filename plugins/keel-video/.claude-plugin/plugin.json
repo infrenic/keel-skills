@@ -1,0 +1,17 @@
+{
+  "name": "keel-video",
+  "version": "1.0.0",
+  "description": "Product demo and explainer videos: script, record a real click-path, voiceover, captions and render.",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "video",
+    "business"
+  ]
+}

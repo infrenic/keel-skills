@@ -1,0 +1,17 @@
+{
+  "name": "keel-brand",
+  "version": "1.0.0",
+  "description": "Founder-led brand presence on LinkedIn and elsewhere, and brand-voice checks before anything ships.",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "brand",
+    "business"
+  ]
+}

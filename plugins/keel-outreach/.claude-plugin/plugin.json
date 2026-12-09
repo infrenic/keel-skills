@@ -1,0 +1,17 @@
+{
+  "name": "keel-outreach",
+  "version": "1.0.0",
+  "description": "Compliant, personalised cold email sequences and LinkedIn message drafts, with deliverability guardrails.",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "outreach",
+    "business"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "keel-marketing",
+  "version": "1.0.0",
+  "description": "Content engine, SEO plus AI-search (GEO) audit, and product launch planning.",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "marketing",
+    "business"
+  ]
+}

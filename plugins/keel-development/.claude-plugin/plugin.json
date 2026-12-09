@@ -1,0 +1,19 @@
+{
+  "name": "keel-development",
+  "description": "Ship features safely: plan, test-first build, verify with evidence and review, plus a pre-release go/no-go readiness check.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "license": "MIT",
+  "keywords": [
+    "tdd",
+    "code-review",
+    "verification",
+    "release",
+    "launch-checklist"
+  ],
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "keel-foundation",
+  "description": "Company context every other Infrenic skill reads (ICP, offer, positioning, voice), plus a security review for third-party skills, plugins and MCP servers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "license": "MIT",
+  "keywords": [
+    "company-context",
+    "icp",
+    "positioning",
+    "brand-voice",
+    "security",
+    "mcp"
+  ],
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills"
+}

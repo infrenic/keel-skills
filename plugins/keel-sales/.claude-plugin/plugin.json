@@ -1,0 +1,17 @@
+{
+  "name": "keel-sales",
+  "version": "1.0.0",
+  "description": "Discovery-call prep and post-call follow-up that moves deals to close.",
+  "author": {
+    "name": "Infrenic",
+    "url": "https://github.com/infrenic"
+  },
+  "homepage": "https://github.com/infrenic/keel-skills",
+  "repository": "https://github.com/infrenic/keel-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "sales",
+    "business"
+  ]
+}
